@@ -1,2 +1,1 @@
 Welcome to the DevProj wiki!
-# [https://github.com/oladimejiala/DevProj/blob/c7fa646c403fda1e16f2d4eff9c74938ce108dbf/index.html](https://github.com/oladimejiala/DevProj/blob/c7fa646c403fda1e16f2d4eff9c74938ce108dbf/index.html)
